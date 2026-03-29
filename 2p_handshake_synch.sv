@@ -1,12 +1,12 @@
 module 2p_handshake_synch (
-    input wire src_clk,
-    input wire src_arst_n,
-    input wire src_valid,
-    output reg src_ready,
-    input wire des_clk,
-    input wire des_arst_n,
-    output reg des_valid,
-    input wire des_ready
+    input logic src_clk,
+    input logic src_arst_n,
+    input logic src_valid,
+    output logic src_ready,
+    input logic des_clk,
+    input logic des_arst_n,
+    output logic des_valid,
+    input logic des_ready
 );
 
 logic src_toggle;
