@@ -38,7 +38,7 @@ always_ff @(posedge src_clk or negedge src_arst_n) begin
 end
 
 
-cdc_synchronizer #)
+cdc_synchronizer #(
     .WIDTH (1),
     .DEPTH (2)
 ) u_ack_sync (
@@ -48,7 +48,7 @@ cdc_synchronizer #)
     .data_out (src_ack_sync)
 );
 
-cdc_synchronizer #)
+cdc_synchronizer #(
     .WIDTH (1),
     .DEPTH (2)
 ) u_req_sync (
